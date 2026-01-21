@@ -1,0 +1,6 @@
+[package]
+name = "Simple_Circuit"
+type = "bin"
+authors = ["Ayush Petwal"]
+
+[dependencies]
